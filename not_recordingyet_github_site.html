@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Official website of not_recordingyet — watch the latest videos, explore behind-the-scenes, and join the community.">
+  <title>not_recordingyet Official Website</title>
+  <style>
+    body {font-family: Arial, sans-serif; background-color: #0f1724; color: #e6eef6; margin:0; padding:0;}
+    header {text-align: center; padding: 50px 20px;}
+    header h1 {font-size: 36px; margin-bottom: 10px;}
+    header p {font-size: 18px; color: #9aa6b2;}
+    .subscribe-button {display:inline-block; margin-top:20px; padding: 12px 24px; background:#FF0000; color:white; text-decoration:none; border-radius:10px; font-weight:bold;}
+    section {max-width: 1000px; margin: 40px auto; padding: 0 20px;}
+    h2 {color: #FF0000; margin-bottom: 20px;}
+    .video {margin-bottom: 30px;}
+    iframe {width: 100%; max-width: 600px; height: 340px; border:none; border-radius:10px;}
+    footer {text-align:center; padding:20px; color: #9aa6b2; margin-top:40px; font-size:14px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>not_recordingyet</h1>
+    <p>Official website of not_recordingyet — fun and entertaining videos about [your niche]!</p>
+    <a href="https://www.youtube.com/@not_recordingyet" target="_blank" class="subscribe-button">Subscribe on YouTube</a>
+  </header>
+
+  <section>
+    <h2>Featured Video</h2>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID_MAIN" allowfullscreen></iframe>
+      <p>Short description of the featured video.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Recent Videos</h2>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" allowfullscreen></iframe>
+      <p>Video 1 title — publish date</p>
+    </div>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" allowfullscreen></iframe>
+      <p>Video 2 title — publish date</p>
+    </div>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" allowfullscreen></iframe>
+      <p>Video 3 title — publish date</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>About</h2>
+    <p>I’m [your name], creator of not_recordingyet. I make entertaining videos about [your topic]. Join the community for fun and exciting content!</p>
+  </section>
+
+  <section>
+    <h2>Support / Merch</h2>
+    <p>Check out my merch or support the channel via PayPal / Patreon.</p>
+    <a href="#" style="color:#FF0000; text-decoration:underline;">Merch / Support link</a>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>For collaborations or business inquiries, email: <a href="mailto:youremail@example.com" style="color:#FF0000; text-decoration:underline;">youremail@example.com</a></p>
+  </section>
+
+  <footer>
+    &copy; <span id="year"></span> not_recordingyet — <a href="https://www.youtube.com/@not_recordingyet" target="_blank" style="color:#FF0000; text-decoration:none;">YouTube</a>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
